@@ -1,5 +1,3 @@
-# Database Architecture & Design
-
 This document outlines the relational database architecture for the **Seminar and Conference Management System**. The database is designed to maintain data consistency, minimize redundancy through normalization, enforce referential integrity, and support the mandatory and selected bonus features defined in the project requirements.
 
 > **Note:** For a visual representation of entity relationships and column-level data types, refer to the Entity Relationship Diagram (`consera-erd.jpg`) in the repository.

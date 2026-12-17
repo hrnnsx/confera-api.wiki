@@ -23,9 +23,9 @@
 
 ## Profile Photo Notes
 
-- Storage bucket: `avatars`
+- Storage bucket: Supabase Bucket
 - Visibility: Public
 - Maximum file size: 5 MB
 - Allowed formats: JPEG, PNG, GIF, WebP
 - Images are uploaded directly to Supabase Storage.
-- The backend stores only the relative image path in `profiles.profile_photo`.
+- The backend stores only the relative image path.
